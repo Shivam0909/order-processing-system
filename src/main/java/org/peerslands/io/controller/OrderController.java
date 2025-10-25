@@ -1,6 +1,5 @@
 package org.peerslands.io.controller;
 
-import org.peerslands.io.dto.OrderResponse;
 import org.peerslands.io.model.Order;
 import org.peerslands.io.model.OrderStatus;
 import org.peerslands.io.service.OrderService;
